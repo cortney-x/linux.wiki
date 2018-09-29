@@ -33,21 +33,19 @@ sudo rm -rf file
 ```
  
 ### 6.删除列出的所有文件
-
 ```
 sudo rm -rf file
+```
 
-``` 
 ### 7.重装nginx
-
 ```
 sudo apt-get update
 sudo apt-get install nginx
-
 ```
 
 ### nginx的其他内容
 #### 测试nginx配置是否正确
+
 ```
 sudo nginx -t
 nginx 
