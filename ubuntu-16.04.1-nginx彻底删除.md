@@ -14,8 +14,15 @@ dpkg --get-selections|grep nginx
 sudo apt-get --purge remove nginx
 sudo apt-get --purge remove nginx-common
 sudo apt-get --purge remove nginx-core
-``` 
 
+```
+
+### 4.查看nginx正在运行的进程，如果有就kill掉
+```
+ps -ef |grep nginx
+
+sudo kill -9 XXX
+```
 
  
 ### 5.全局查找与nginx相关的文件
@@ -29,12 +36,14 @@ sudo rm -rf file
 
 ```
 sudo rm -rf file
+
 ``` 
 ### 7.重装nginx
 
 ```
 sudo apt-get update
 sudo apt-get install nginx
+
 ```
 
 ### nginx的其他内容
@@ -46,6 +55,7 @@ nginx
 sudo service nginx restart
 nginx: [emerg] a duplicate default server for 0.0.0.0:80 in /etc/nginx/sites-enabled/ms.recipe_box.com.conf:2
 删除/etc/nginx/sites-available/default文件，重新启动服务即可
+
 ```
 
 
