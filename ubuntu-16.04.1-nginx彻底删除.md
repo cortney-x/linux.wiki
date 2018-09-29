@@ -15,13 +15,8 @@ sudo apt-get --purge remove nginx
 sudo apt-get --purge remove nginx-common
 sudo apt-get --purge remove nginx-core
 ``` 
-### 4.查看nginx正在运行的进程，如果有就kill掉
 
-```
-ps -ef |grep nginx
 
-sudo kill -9 XXX
-```
  
 ### 5.全局查找与nginx相关的文件
 
